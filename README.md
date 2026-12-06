@@ -162,6 +162,11 @@ pip install -r requirements.txt
 
 This project demonstrates the application of deep learning and computer vision for military-related object detection using YOLO11. It combines image and video detection with explainable AI techniques such as SHAP and EigenCAM to explore model performance and interpretability.
 
+ 
+ ## Project Results and Visualizations
+
+### Object Detection Outputs
+
 ## Author
 
 **Maheswari R**
