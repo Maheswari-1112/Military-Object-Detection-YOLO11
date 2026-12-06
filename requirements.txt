@@ -1,0 +1,19 @@
+# Military Object Detection - Python dependencies
+
+# YOLO11 object detection
+ultralytics
+
+# Deep learning
+torch
+torchvision
+
+# Computer vision and image processing
+opencv-python
+
+# Explainable AI / CAM visualizations
+torchcam
+grad-cam
+
+# Visualization
+matplotlib
+numpy
