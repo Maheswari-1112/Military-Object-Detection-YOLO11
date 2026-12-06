@@ -123,7 +123,11 @@ Military-Object-Detection/
 Clone the repository:
 
 ```bash
-git clone https://github.com/Maheswari-1112
+git clone https://github.com/Maheswari-1112/Military-Object-Detection-YOLO11.git
+
+cd Military-Object-Detection-YOLO11
+
+pip install -r requirements.txt
 ```
 
 Navigate to the project directory:
