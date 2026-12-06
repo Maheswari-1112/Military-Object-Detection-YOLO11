@@ -167,6 +167,16 @@ This project demonstrates the application of deep learning and computer vision f
 
 ### Object Detection Outputs
 
+ ![Detection Output 1](detection_output_1.png.jpeg)
+
+![Detection Output 2](detection_output_2.png.jpeg)
+
+![Detection Output 3](detection_output_3.png.jpeg)
+
+![Detection Output 4](detection_output_4.png.jpeg)
+
+![Detection Output 5](detection_output_5.png.jpeg)
+
 ## Author
 
 **Maheswari R**
