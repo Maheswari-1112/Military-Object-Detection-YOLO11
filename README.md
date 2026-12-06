@@ -158,11 +158,7 @@ pip install -r requirements.txt
 - Improve explainability and visualization techniques.
 - Evaluate performance on additional datasets.
 
-## Conclusion
-
-This project demonstrates the application of deep learning and computer vision for military-related object detection using YOLO11. It combines image and video detection with explainable AI techniques such as SHAP and EigenCAM to explore model performance and interpretability.
-
- 
+  
  ## Project Results and Visualizations
 
 ### Object Detection Outputs
@@ -176,6 +172,38 @@ This project demonstrates the application of deep learning and computer vision f
 ![Detection Output 4](detection_output_4.png.jpeg)
 
 ![Detection Output 5](detection_output_5.png.jpeg)
+
+![Detection Output 6](detection_output_6.png.jpeg)
+
+![Detection Output 7](detection_output_7.png.jpeg)
+
+![Detection Output 8](detection_output_8.png.jpeg)
+
+![Detection Output 9](detection_output_9.png.jpeg)
+
+![Detection Output 10](detection_output_10.png.jpeg)
+
+![Detection Output 11](detection_output_11.png.jpeg)
+
+![Detection Output 12](detection_output_12.png.jpeg)
+
+![Detection Output 13](detection_output_13.png.jpeg)
+
+![Detection Output 14](detection_output_14.png.jpeg)
+
+![Detection Output 15](detection_output_15.png.jpeg)
+
+![Detection Output 16](detection_output_16.png.jpeg)
+
+![Detection Output 17](detection_output_17.png.jpeg)
+
+![Detection Output 18](detection_output_18.png.jpeg)
+
+![Detection Output 19](detection_output_19.png.jpeg)
+
+## Conclusion
+
+This project demonstrates the application of deep learning and computer vision for military-related object detection using YOLO11. It combines image and video detection with explainable AI techniques such as SHAP and EigenCAM to explore model performance and interpretability.
 
 ## Author
 
